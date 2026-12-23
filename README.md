@@ -18,4 +18,4 @@ node main.ts
 
 This writes the entry line to `/output/entry.txt`.
 
-Bounty: https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e
+Bounty: [https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
